@@ -1,6 +1,6 @@
 (() => {
     const homeUrl = new URL("/Pages/Home.html", window.location.origin).href;
-    const choice = window.prompt("1-Blob\n2-about:blank\n3-Open site\n4-Repository");
+    const choice = window.prompt("1-Blob\n2-about:blank\n3-Open site\n4-Production website");
 
     const iframeMarkup = `<iframe src="${homeUrl}" style="position:fixed;inset:0;width:100%;height:100%;border:0"></iframe>`;
     const standalonePage = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Wagon Site</title><style>html,body{height:100%;margin:0}</style></head><body>${iframeMarkup}</body></html>`;
@@ -18,6 +18,6 @@
     } else if (choice === "3") {
         window.open(homeUrl, "_blank");
     } else if (choice === "4") {
-        window.open("https://github.com/The-Wagonization/The-Wagon-Site/", "_blank");
+        window.open("https://thewagonsite.vercel.app", "_blank");
     }
 })();
