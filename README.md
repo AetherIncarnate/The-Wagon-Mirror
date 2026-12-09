@@ -15,4 +15,8 @@ This repository is a static website; it does not need a build step or environmen
 
 For local testing, the existing `npm start` command serves the site on port 5000.
 
+## Keep this fork in sync
+
+The GitHub Actions workflow in `.github/workflows/sync-upstream.yml` merges `The-Wagonization/The-Wagon-Site`'s `main` branch into this fork's `main` daily at 04:17 UTC. You can also run it from the repository's **Actions** tab with **Run workflow**. If upstream changes conflict with this fork, the workflow stops without pushing so the conflict can be resolved manually.
+
 Join the [Discord](https://discord.com/invite/mSZ2YWzg68).
